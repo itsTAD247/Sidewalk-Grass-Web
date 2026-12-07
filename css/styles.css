@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background-color: #359E51;
+
+    margin: 0;
+    padding: 1em;
+    
+    color: #4F0025;
+}
+
+header {
+    display: flex;
+    
+    padding: 1em;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+header section {
+    padding: .5em 5em;
+}
+
+dl dt {
+    font-weight: bold;
+}
+
+.member {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 5px;
+}
+
+a {
+    color: #4F0025;
+    text-decoration: none;
+}
+
+#wrapper {
+    background-color: #9FBAA6;
+
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 90%;
+    border: 1px solid #000000;
+}
