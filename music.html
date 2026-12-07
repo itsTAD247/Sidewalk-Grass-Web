@@ -2,22 +2,22 @@
 
 <html lang="en">
 
-    <head>
-        <title>Sidewalk Grass || Home</title>
-        
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>Sidewalk Grass || Home</title>
 
-        <link href="css/styles.css" rel="stylesheet">
-        <link href="css/navbar.css" rel="stylesheet">
-        <link href="css/player.css" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <script src="scripts/player.js" defer></script>
-    </head>
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/navbar.css" rel="stylesheet">
+    <link href="css/player.css" rel="stylesheet">
 
-    <body>
-        <div id="wrapper">
-            <header>
+    <script src="scripts/player.js" defer></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
             <div id="navbar">
                 <section class="header_section">
                     <a href="index.html"><img src="images/logo.png" alt="Sidewalk Grass Logo" width="350"
@@ -40,39 +40,42 @@
                 </div>
             </div>
         </header>
-            <body>
-                <h2>Upcoming Releases!</h2>
+
+        <body>
+            <h2>Upcoming Releases!</h2>
+            <p>
+                Insert some text here... blah blah blah...
+            </p>
+            <div>
+                <h3>Demos</h3>
+                <section>
+                    <audio controls preload="metadata">
+                        <source src="media/BANG - 9_8, try master.wav" type="audio/wav" loop>
+                    </audio>
+                </section>
                 <p>
-                    Insert some text here... blah blah blah... 
+                    Imagine a music player right here...
                 </p>
-                <div>
-                    <h3>Demos</h3>
-                    <section>
-                        <audio controls preload="metadata">
-                            <source src="media/BANG - 9_8, try master.wav" type="audio/wav" loop>
-                        </audio>
-                    </section>
-                    <p>
-                        Imagine a music player right here... 
-                    </p>
 
-                    <div id="player">
-                        <p>Now Playing</p>
+                <div id="player">
+                    <p>Now Playing</p>
 
-                        <div id="controls">
-                            <button id="play-icon">▶</button>
-                            <span id="current-time">0:00</span>
-                            <input type="range" id="seek-slider" max="100" value="0">
-                            <span id="duration">0:00</span>
-                            <output id="volume-out">100</output>
-                            <input type="range" id="volume" max="100" value="100">
-                            <button id="mute">O</button>
-                        </div>
+                    <div id="controls">
+                        <button id="play-icon">▶</button>
+                        <span id="current-time">0:00</span>
+                        <input type="range" id="seek-slider" max="100" value="0">
+                        <span id="duration">0:00</span>
+                        <output id="volume-out"></output>
+                        <input type="range" id="volume" max="100" value="100">
+                        <button id="mute">
+                            <img id="toggleImg" src="images/unmute.png" width="20px">
+                        </button>
                     </div>
                 </div>
-            </body>
-            <footer></footer>
-        </div>
-    </body>
-    
+            </div>
+        </body>
+        <footer></footer>
+    </div>
+</body>
+
 </html>

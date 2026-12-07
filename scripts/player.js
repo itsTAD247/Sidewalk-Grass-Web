@@ -1,4 +1,5 @@
 const playPauseBtn = document.getElementById('play-icon');
+const img = document.getElementById('toggleImg');
 
 const audio = document.querySelector('audio');
 const durContainer = document.getElementById('duration');
@@ -31,6 +32,7 @@ playPauseBtn.addEventListener('click', () => {
         state = 'play'
     }
 });
+
 //
 // Slider Controls
 //
@@ -99,14 +101,15 @@ mute.addEventListener('click', () => {
     if(muteState === 'unmute') {
         audio.muted = true;
 
-        mute.textContent = '_';
+        img.src = 'images/mute.png';
         muteState = 'mute';
     } else {
         audio.muted = false;
 
-        mute.textContent = 'O'
+        img.src = 'images/unmute.png';
         muteState = 'unmute';
     }
+
 });
 
 if(audio.readyState > 0) {
