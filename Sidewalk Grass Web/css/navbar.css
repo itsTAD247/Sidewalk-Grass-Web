@@ -1,0 +1,68 @@
+nav {
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4F0025;
+}
+
+nav a:link {
+    color: #4F0025;
+}
+
+nav a:visited {
+    color: #4F0025;
+}
+
+nav a:hover {
+    color: #478E75;
+}
+
+nav ul {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    
+    font-size: 1.5em;
+
+    list-style: none;
+}
+
+nav li {
+    padding: 0.5em;
+
+    border-right: 1px solid #000000;
+    border-left: 1px solid #000000;
+}
+
+#navbar {
+    display: grid;
+    /* position: fixed; */
+    grid-auto-flow: column;
+    grid-template-columns: 1fr;
+    
+    align-items: center;
+
+    width: 80%;
+}
+
+#navlink {
+    display: flex;
+    align-items: center;
+    
+    height: 100%;
+}
+
+#links {
+    background-color: #829286;
+    
+    border: 2px solid #4F0025;
+    border-radius: 8px;
+
+    padding-left: 40px;
+}
+
+.header_section {
+    display: grid;
+}
