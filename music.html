@@ -10,6 +10,9 @@
 
         <link href="css/styles.css" rel="stylesheet">
         <link href="css/navbar.css" rel="stylesheet">
+        <link href="css/player.css" rel="stylesheet">
+
+        <script src="scripts/player.js" defer></script>
     </head>
 
     <body>
@@ -42,7 +45,7 @@
                 <p>
                     Insert some text here... blah blah blah... 
                 </p>
-                <div id="player">
+                <div>
                     <h3>Demos</h3>
                     <section>
                         <audio controls preload="metadata">
@@ -52,6 +55,18 @@
                     <p>
                         Imagine a music player right here... 
                     </p>
+
+                    <div id="player">
+                        <p>Now Playing</p>
+                        <div id="controls">
+                            <button id="play-icon">▶</button>
+                            <span id="current-time">0:00</span>
+                            <input type="range" id="seek-slider" max="100" value="0">
+                            <span id="duration">0:00</span>
+                            <output id="volume-out">100</output>
+                            <input type="range" id="volume" max="100" value="100">
+                        </div>
+                    </div>
                 </div>
             </body>
             <footer></footer>
