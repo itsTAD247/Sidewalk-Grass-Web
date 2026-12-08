@@ -6,9 +6,16 @@ button {
 }
 
 #player {
-  /* display: flex; */
+  display: flex;
+  flex-flow: column;
   max-width: 500px;
+  background-color: #216834;
 
+}
+
+#player img {
+  align-items: center;
+  padding: 20px 10px 2px 10px;
 }
 
 #controls {
@@ -16,7 +23,6 @@ button {
   align-items: center;
 
   max-width: 500px;
-  width: 95%;
   height: 64px;
   background-color: #925974;
   
