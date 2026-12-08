@@ -92,7 +92,7 @@ seekSlide.addEventListener('change', () => {
 volSlide.addEventListener('input', (e) => {
     const value = e.target.value;
 
-    output.textContent = value;
+    // output.textContent = value;
     audio.volume = value / 100;
 });
 
