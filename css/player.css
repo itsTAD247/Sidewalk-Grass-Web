@@ -15,7 +15,26 @@ button {
 
 #player img {
   align-items: center;
-  padding: 20px 10px 2px 10px;
+  padding: 0 10px 2px 10px;
+}
+
+#track-list {
+  display: flex;
+  flex-flow: row;
+
+  padding-left: 10px;
+}
+
+#track-list p {
+  font-size: 1.25em;
+}
+
+#track-list span {
+  display: flex;
+  align-items: center;
+
+  font-size: 1em;
+  padding-left: 15px;
 }
 
 #controls {
