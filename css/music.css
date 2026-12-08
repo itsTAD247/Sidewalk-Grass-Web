@@ -1,0 +1,22 @@
+#music-container {
+    display: flex;
+}
+
+#song-list ul {
+    display: flex;
+    flex-flow: column;
+
+    gap: 20px;
+    padding: 30px 40px;
+
+    list-style: none;
+
+    font-size: 1.25em;
+}
+
+#song-list li {
+    background-color: #FFFFFF;
+    padding: 20px;
+
+    width: 600px;
+}
