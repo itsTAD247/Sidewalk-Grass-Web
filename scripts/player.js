@@ -12,6 +12,11 @@ const volSlide = document.getElementById('volume');
 const output = document.getElementById('volume-out');
 const mute = document.getElementById('mute');
 
+const bangButton = document.getElementById('bang');
+const cloudButton = document.getElementById('cloud');
+
+const trackName = document.getElementById('current-track');
+
 let af = null;
 let state = 'play';
 let muteState = 'unmute';
@@ -111,6 +116,33 @@ mute.addEventListener('click', () => {
     }
 
 });
+
+bangButton.addEventListener('click', () => {
+    audio.src = 'media/BANG.wav';
+    audio.load();
+
+    cancelAnimationFrame(af);
+    state = 'play';
+
+    trackName.textContent = 'Bang Bang Baby';
+});
+
+cloudButton.addEventListener('click', () => {
+    audio.src = 'media/CLOUD.wav';
+    audio.load();
+
+    requestAnimationFrame(whilePlay);
+    state = 'play';
+
+    trackName.textContent = 'Cloud Bridges';
+});
+
+audio.addEventListener('loadedmetadata', () => {
+    audio.pause();
+    playPauseBtn.textContent = '▶'
+    cancelAnimationFrame(af);
+    state = 'play'
+})
 
 if(audio.readyState > 0) {
     displayDur();
