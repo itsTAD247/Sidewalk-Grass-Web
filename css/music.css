@@ -20,3 +20,19 @@
 
     width: 600px;
 }
+
+.song {
+    display: flex;
+    align-items: center;
+    
+    gap: 10px;
+}
+
+.song p {
+    width: 80%;
+}
+
+.pick-button {
+    height: 35px;
+    width: 100px;
+}
