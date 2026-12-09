@@ -2,19 +2,20 @@
 
 <html lang="en">
 
-    <head>
-        <title>Sidewalk Grass || Home</title>
-        
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>Sidewalk Grass || Home</title>
 
-        <link href="css/styles.css" rel="stylesheet">
-        <link href="css/navbar.css" rel="stylesheet">
-    </head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <body>
-        <div id="wrapper">
-            <header>
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/navbar.css" rel="stylesheet">
+    <link href="css/contact.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
             <div id="navbar">
                 <section class="header_section">
                     <a href="index.html"><img src="images/logo.png" alt="Sidewalk Grass Logo" width="350"
@@ -37,20 +38,55 @@
                 </div>
             </div>
         </header>
-            <body>
-                <h2>Contact us!</h2>
+
+        <body>
+            <h2>Contact us!</h2>
+            <p>
+                Insert some text here... blah blah blah...
+            </p>
+            <div id="form">
+                <h3>Demos</h3>
                 <p>
-                    Insert some text here... blah blah blah... 
+                    Imagine a form right here... it'll send an email to us with booking inquiries..
                 </p>
-                <div id="player">
-                    <h3>Demos</h3>
-                    <p>
-                        Imagine a form right here... it'll send an email to us with booking inquiries.. 
-                    </p>
-                </div>
-            </body>
-            <footer></footer>
-        </div>
-    </body>
-    
+
+                <form>
+                    <div class="form-section">
+                        <div class="form-element">
+                            <label for="fName">First Name</label><br>
+                            <input type="text" id="fName" name="fName"><br>
+                        </div>
+                        <div class="form-element">
+                            <label for="lName">Last Name</label><br>
+                            <input type="text" id="lName" name="lName"><br><br>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-element">
+                            <label for="email">Email</label><br>
+                            <input type="text" id="email" name="email"><br>
+                        </div>
+
+                        <div class="form-element">
+                            <label for="phone">Phone Number</label><br>
+                            <input type="text" id="phone" name="phone"><br><br>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <label for="message">Your Message</label><br>
+                        <input type="text" id="message" name="message">
+                    </div>
+
+                    <div class="form-element">
+                        <input type="submit" value="Submit">
+                    </div>
+                </form>
+            </div>
+        </body>
+        <footer></footer>
+    </div>
+</body>
+
 </html>
