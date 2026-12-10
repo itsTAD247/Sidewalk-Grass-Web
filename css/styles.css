@@ -40,6 +40,12 @@ a {
     text-decoration: none;
 }
 
+#content {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
 #wrapper {
     background-color: #9FBAA6;
 

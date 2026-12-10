@@ -1,3 +1,24 @@
-.form-element {
-    display: grid;
+form {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+
+    max-width: 900px;
+}
+
+#form {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    max-width: 900px;
+}
+
+.form-section {
+    display: flex;
+    flex-flow: row;
+
+    width: 90%;
+
+    padding: 0 20px;
+    gap: 25px;
 }
