@@ -48,3 +48,8 @@
 #navbar {
     position: fixed;
 }
+
+td {
+  padding: 15px;
+  border-right: 1px solid #4F0025;
+}
