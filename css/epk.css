@@ -1,9 +1,15 @@
 #content-container {
+    display: grid;
+    justify-content: center;
+
+    width: 90%;
+}
+
+#top {
     display: flex;
     flex-flow: row;
 
-    gap: 20px;
-    width: 80%;
+    gap: 50px;
 }
 
 #main {
@@ -14,10 +20,21 @@
     width: 40%;
 }
 
-#press {
+/* #press {
     width: 80%;
 }
 
 #contact {
     width: 80%;
+} */
+
+#media {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    border-bottom: 1px solid #FFF;
 }
