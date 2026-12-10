@@ -14,8 +14,11 @@ const mute = document.getElementById('mute');
 
 const bangButton = document.getElementById('bang');
 const cloudButton = document.getElementById('cloud');
+const bitterButton = document.getElementById('bitter');
+const sextraButton = document.getElementById('sextra');
 
 const trackName = document.getElementById('current-track');
+const albumCover = document.getElementById('album');
 
 let af = null;
 let state = 'play';
@@ -125,6 +128,7 @@ bangButton.addEventListener('click', () => {
     state = 'play';
 
     trackName.textContent = 'Bang Bang Baby';
+    albumCover.src = 'images/ep_cover.jpg';
 });
 
 cloudButton.addEventListener('click', () => {
@@ -135,6 +139,29 @@ cloudButton.addEventListener('click', () => {
     state = 'play';
 
     trackName.textContent = 'Cloud Bridges';
+    albumCover.src = 'images/ep_cover.jpg';
+});
+
+bitterButton.addEventListener('click', () => {
+    audio.src = 'media/BITTER.mp3';
+    audio.load();
+
+    cancelAnimationFrame(af);
+    state = 'play';
+
+    trackName.textContent = 'Bittersweet';
+    albumCover.src = 'images/bitter.JPG';
+});
+
+sextraButton.addEventListener('click', () => {
+    audio.src = 'media/SEXTRA.wav';
+    audio.load();
+
+    requestAnimationFrame(whilePlay);
+    state = 'play';
+
+    trackName.textContent = 'Sextraterrestrial';
+    albumCover.src = 'images/sextra.jpeg';
 });
 
 audio.addEventListener('loadedmetadata', () => {

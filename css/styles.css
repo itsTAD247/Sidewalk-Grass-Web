@@ -5,6 +5,7 @@
 body {
     display: flex;
     background-color: #359E51;
+    background-image: url(../images/grass_texture.jpg);
 
     margin: 0;
     padding: 1em;
