@@ -20,6 +20,7 @@ header {
     margin: 0 auto;
 
     text-align: center;
+    justify-content: center;
 }
 
 header section {
@@ -61,4 +62,20 @@ a {
     padding: 0 20px;
     width: 90%;
     border: 1px solid #000000;
+}
+
+@media (min-width: 600px) {
+    #navbar {
+        flex-flow: column;
+        justify-content: space-around;
+        position: relative;
+    }
+    section {
+        min-width: 30%;
+        flex: 1;
+    }
+    #navlinks {
+        min-width: 30%;
+        flex: 1;
+    }
 }

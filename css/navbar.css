@@ -37,10 +37,9 @@ nav li {
 }
 
 #navbar {
-    display: grid;
+    display: flex;
     /* position: fixed; */
-    grid-auto-flow: column;
-    grid-template-columns: 1fr;
+    flex-direction: row;
     
     align-items: center;
 
