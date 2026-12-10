@@ -1,0 +1,23 @@
+#content-container {
+    display: flex;
+    flex-flow: row;
+
+    gap: 20px;
+    width: 80%;
+}
+
+#main {
+    width: 60%;
+}
+
+#side {
+    width: 40%;
+}
+
+#press {
+    width: 80%;
+}
+
+#contact {
+    width: 80%;
+}
