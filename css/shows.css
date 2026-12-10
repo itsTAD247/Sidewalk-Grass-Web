@@ -18,3 +18,10 @@
     border-left: 1px solid #000;
     border-right: 1px solid #000;
 }
+
+.date-container {
+    display: flex;
+    flex-flow: column;
+
+    gap: 15px;
+} 
