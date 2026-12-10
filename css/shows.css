@@ -24,4 +24,28 @@
     flex-flow: column;
 
     gap: 15px;
-} 
+}
+
+#main {
+    display: flex;
+    flex-flow: row;
+}
+
+#fliers {
+    display: flex;
+    padding: 10px;
+}
+
+#fliers ul {
+    display: flex;
+    flex-flow: column;
+    list-style: none;
+
+    gap: 10px;
+}
+
+#fliers li {
+    padding: 10px;
+    background-color: #216834;
+    background-image: url(../images/grass_texture.jpg);
+}
