@@ -1,0 +1,20 @@
+.event-card {
+    display: flex;
+    flex-flow: row;
+
+    width: 900px;
+    gap: 10px;
+}
+
+.event-card-date {
+    width: 10%;
+    height: 160px;
+}
+
+.event-card-content {
+    padding: 10px 40px 20px 40px;
+    width: 70%;
+
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+}
