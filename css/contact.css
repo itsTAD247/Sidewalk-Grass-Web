@@ -25,6 +25,11 @@ form {
 
 #social-links li {
     height: 50px;
+
+    border: 1px solid #FFF;
+    border-radius: 20px;
+
+    background-color: #FFF0E1;
 }
 
 #social-links a {
@@ -56,3 +61,4 @@ form {
 input[type='text'] {
     width: 300px;
 }
+

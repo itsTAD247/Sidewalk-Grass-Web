@@ -43,7 +43,7 @@ nav li {
     
     align-items: center;
 
-    width: 80%;
+    max-width: 80%;
 }
 
 #navlink {
