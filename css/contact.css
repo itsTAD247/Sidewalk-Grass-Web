@@ -4,7 +4,7 @@ form {
     align-items: center;
     justify-content: center;
 
-    width: 900px;
+    width: 90%;
 }
 
 #container {
@@ -13,6 +13,22 @@ form {
 
 #social-links {
     width: 900px;
+}
+
+#social-links ul {
+    display: grid;
+    grid-auto-flow: column;
+    list-style: none;
+
+    gap: 10px;
+}
+
+#social-links li {
+    height: 50px;
+}
+
+#social-links a {
+    height: 50px;
 }
 
 #form {
@@ -30,6 +46,13 @@ form {
     width: 90%;
 
     padding: 0 20px;
-    gap: 25px;
+    gap: 40px;
 }
 
+.link-container {
+    display: flex;
+}
+
+input[type='text'] {
+    width: 300px;
+}
