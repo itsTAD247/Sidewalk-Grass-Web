@@ -2,7 +2,7 @@
     display: grid;
     justify-content: center;
 
-    width: 90%;
+    max-width: 90%;
 }
 
 #top {

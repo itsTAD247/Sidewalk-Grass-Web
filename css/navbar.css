@@ -23,7 +23,7 @@ nav ul {
     display: grid;
     grid-auto-flow: column;
     gap: 20px;
-    
+
     font-size: 1.5em;
 
     list-style: none;
@@ -37,25 +37,24 @@ nav li {
 }
 
 #navbar {
-    display: flex;
-    /* position: fixed; */
-    flex-direction: row;
-    
-    align-items: center;
+    flex-flow: column;
+    justify-content: space-around;
+    position: relative;
 
-    max-width: 80%;
+
+    min-width: 90%;
 }
 
 #navlink {
     display: flex;
     align-items: center;
-    
+
     height: 100%;
 }
 
 #links {
     background-color: #829286;
-    
+
     border: 2px solid #4F0025;
     border-radius: 8px;
 
@@ -64,4 +63,28 @@ nav li {
 
 .header_section {
     display: grid;
+}
+
+@media (min-width: 1400px) {
+    #navbar {
+        display: flex;
+        flex-flow: row nowrap;
+        /* display: flex; */
+        /* position: fixed;
+        flex-direction: row;
+        justify-content: space-around;
+        flex: auto;
+
+        align-items: center; */
+    }
+
+    section {
+        min-width: 30%;
+        flex: 1;
+    }
+
+    #navlinks {
+        min-width: 30%;
+        flex: 1;
+    }
 }

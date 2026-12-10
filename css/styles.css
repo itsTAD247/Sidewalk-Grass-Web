@@ -21,6 +21,7 @@ header {
 
     text-align: center;
     justify-content: center;
+    font-size: 1em;
 }
 
 header section {
@@ -74,8 +75,10 @@ a {
     display: flex;
     flex-flow: column;
     align-items: center;
+    justify-content: center;
     
     padding: 20px;
+    font-size: 1.1em;
 }
 
 #wrapper {
@@ -88,22 +91,7 @@ a {
 
     margin: 0 auto;
     padding: 0 20px;
-    width: 90%;
+    /* max-width: 90%; */
     border: 1px solid #000000;
 }
 
-@media (min-width: 600px) {
-    #navbar {
-        flex-flow: column;
-        justify-content: space-around;
-        position: relative;
-    }
-    section {
-        min-width: 30%;
-        flex: 1;
-    }
-    #navlinks {
-        min-width: 30%;
-        flex: 1;
-    }
-}
