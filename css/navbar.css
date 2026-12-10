@@ -42,7 +42,7 @@ nav li {
     position: relative;
 
 
-    min-width: 90%;
+    min-width: 70%;
 }
 
 #navlink {
@@ -64,27 +64,10 @@ nav li {
 .header_section {
     display: grid;
 }
-
-@media (min-width: 1400px) {
+@media (min-width: 1600px) {
     #navbar {
         display: flex;
-        flex-flow: row nowrap;
-        /* display: flex; */
-        /* position: fixed;
-        flex-direction: row;
-        justify-content: space-around;
-        flex: auto;
-
-        align-items: center; */
-    }
-
-    section {
-        min-width: 30%;
-        flex: 1;
-    }
-
-    #navlinks {
-        min-width: 30%;
-        flex: 1;
+        flex-flow: row ;
+        max-width: 90%;
     }
 }
