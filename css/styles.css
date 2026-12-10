@@ -40,6 +40,14 @@ a {
     text-decoration: none;
 }
 
+#content {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    
+    padding: 20px;
+}
+
 #wrapper {
     /* display: flex;
     flex-flow: column;
