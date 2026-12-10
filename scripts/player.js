@@ -144,6 +144,14 @@ audio.addEventListener('loadedmetadata', () => {
     state = 'play'
 })
 
+document.querySelectorAll('.nav-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.nav-btn, .view-box').forEach(el => el.classList.remove('is-open'));
+        btn.classList.add('is-open');
+        document.getElementById(btn.dataset.target).classList.add('is-open')
+    });
+});
+
 if(audio.readyState > 0) {
     displayDur();
     setMax();

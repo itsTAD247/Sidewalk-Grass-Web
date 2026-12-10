@@ -21,8 +21,7 @@
         <header>
             <div id="navbar">
                 <section class="header_section">
-                    <a href="index.html"><img src="images/logo.png" alt="Sidewalk Grass Logo" width="350"
-                            height="200"></a>
+                    <a href="index.html"><img src="images/logo.png" alt="Sidewalk Grass Logo" width="400"></a>
                 </section>
 
                 <div id="navlink">
@@ -76,8 +75,13 @@
                         </div>
                     </div>
 
-                    <div id="song-list">
-                        <div id="demos">
+                    <div class="widget-box" id="song-list">
+                        <div id="nav-row" role="tablist">
+                            <button class="nav-btn is-open" data-target="demos" role="tab">Demos</button>
+                            <button class="nav-btn" data-target="singles" role="tab">Singles</button>
+                        </div>
+                        <div id="demos" class="view-box is-open" role="tabpanel">
+
                             <h3>Demos</h3>
                             <ul>
                                 <li>
@@ -103,6 +107,23 @@
                                 </li>
                                 <li>
                                     Bittersweet
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="singles" class="view-box" role="tabpanel">
+                            <h3>Singles</h3>
+                            <ul>
+                                <li>
+                                    <div class="song">
+                                        <p>Bittersweet</p>
+                                        <button class="pick-button" id="bitter">Play</button>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="song">
+                                        <p>Sextraterrestrial</p>
+                                        <button class="pick-button" id="sextra">Play</button>
+                                    </div>
                                 </li>
                             </ul>
                         </div>
